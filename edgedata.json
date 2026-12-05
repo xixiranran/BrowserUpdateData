@@ -1,0 +1,221 @@
+{
+    "time": 1796489227249,
+    "data": {
+        "win_x86": {
+            "stable": {
+                "size": 242457464,
+                "sha1": "45a3b089c7df5604a848767df844b0e4c8f7b641",
+                "sha256": "ec2010bb9105bed4bbd146e0ecf750da6c097cd29780de41ee2e417a4cbce13f",
+                "urls": [
+                    "http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e479bc47-76e9-4eb9-9f80-5a5229f61ecf?P1=1797007051&P2=404&P3=2&P4=eV3hT6K8rLxIqBT8eamBX5BwojQi%2fRCaWTJRgHLKTz574yhwHm3iT6nQsqlFSDg0TCOuudM9JN%2fk9h0Ufs369Q%3d%3d",
+                    "http://msedge.f.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e479bc47-76e9-4eb9-9f80-5a5229f61ecf?P1=1797007051&P2=404&P3=2&P4=eV3hT6K8rLxIqBT8eamBX5BwojQi%2fRCaWTJRgHLKTz574yhwHm3iT6nQsqlFSDg0TCOuudM9JN%2fk9h0Ufs369Q%3d%3d",
+                    "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e479bc47-76e9-4eb9-9f80-5a5229f61ecf?P1=1797007051&P2=404&P3=2&P4=eV3hT6K8rLxIqBT8eamBX5BwojQi%2fRCaWTJRgHLKTz574yhwHm3iT6nQsqlFSDg0TCOuudM9JN%2fk9h0Ufs369Q%3d%3d",
+                    "https://msedge.sf.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e479bc47-76e9-4eb9-9f80-5a5229f61ecf?P1=1797007051&P2=404&P3=2&P4=eV3hT6K8rLxIqBT8eamBX5BwojQi%2fRCaWTJRgHLKTz574yhwHm3iT6nQsqlFSDg0TCOuudM9JN%2fk9h0Ufs369Q%3d%3d"
+                ],
+                "version": "158.0.4370.61",
+                "label": "Stable\u7a33\u5b9a\u7248",
+                "updatetime": 1796402251469
+            },
+            "win7and8": {
+                "size": 128512968,
+                "sha1": "4f31ac86b36f7d3e41edb09a65a4bf39803caeba",
+                "sha256": "2b48ce3b304b7b9a8f9377a42d8661ecdc53c5f2c6ee708da9d62127c7802c18",
+                "urls": [
+                    "http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/d87a3bbd-7fe5-4ec3-b806-293cca78b363?P1=1713971707&P2=404&P3=2&P4=SgXN3%2bPL3H9%2fqIOGDt4CNheAoFa%2bUnhXNxU%2b6thY9XTEnjymqpyQBmdICZwMl2FQx2NAzgv9Y3EjDv9UVO4O3g%3d%3d",
+                    "http://msedge.f.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/d87a3bbd-7fe5-4ec3-b806-293cca78b363?P1=1713971708&P2=404&P3=2&P4=kRo%2f%2fDaM8C1jnsDRf6uCxZeFIeCLbR%2bDBwYJ0LYTETh2vDhTQbPYS9ipmLzLOnEeSViszLhuGYozvXc24IG2JA%3d%3d",
+                    "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/d87a3bbd-7fe5-4ec3-b806-293cca78b363?P1=1713971707&P2=404&P3=2&P4=SgXN3%2bPL3H9%2fqIOGDt4CNheAoFa%2bUnhXNxU%2b6thY9XTEnjymqpyQBmdICZwMl2FQx2NAzgv9Y3EjDv9UVO4O3g%3d%3d",
+                    "https://msedge.sf.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/d87a3bbd-7fe5-4ec3-b806-293cca78b363?P1=1713971708&P2=404&P3=2&P4=kRo%2f%2fDaM8C1jnsDRf6uCxZeFIeCLbR%2bDBwYJ0LYTETh2vDhTQbPYS9ipmLzLOnEeSViszLhuGYozvXc24IG2JA%3d%3d"
+                ],
+                "version": "109.0.1518.140",
+                "label": "win7and8\u7a33\u5b9a\u7248",
+                "updatetime": 1713344278874
+            },
+            "beta": {
+                "size": 243881296,
+                "sha1": "b389eb3e293473ed596af0f96f1db10a7c82d7b2",
+                "sha256": "fc63f20d270b89cda37dade66cd84241b2714a8ba4a2e3407723412008c4b568",
+                "urls": [
+                    "http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/cb90d835-256b-4b5b-8825-4b9a331ff56a?P1=1797094020&P2=404&P3=2&P4=lPuDyaJ4mGT%2fugGW1a6wFxpHahp8JK2scIdoo%2bc9lQ7ifSi0cnsWIZiqXx9dM1e%2fFGfOUPbSJJLSX%2fnmpIgDqA%3d%3d",
+                    "http://msedge.f.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/cb90d835-256b-4b5b-8825-4b9a331ff56a?P1=1797094020&P2=404&P3=2&P4=lPuDyaJ4mGT%2fugGW1a6wFxpHahp8JK2scIdoo%2bc9lQ7ifSi0cnsWIZiqXx9dM1e%2fFGfOUPbSJJLSX%2fnmpIgDqA%3d%3d",
+                    "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/cb90d835-256b-4b5b-8825-4b9a331ff56a?P1=1797094020&P2=404&P3=2&P4=lPuDyaJ4mGT%2fugGW1a6wFxpHahp8JK2scIdoo%2bc9lQ7ifSi0cnsWIZiqXx9dM1e%2fFGfOUPbSJJLSX%2fnmpIgDqA%3d%3d",
+                    "https://msedge.sf.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/cb90d835-256b-4b5b-8825-4b9a331ff56a?P1=1797094020&P2=404&P3=2&P4=lPuDyaJ4mGT%2fugGW1a6wFxpHahp8JK2scIdoo%2bc9lQ7ifSi0cnsWIZiqXx9dM1e%2fFGfOUPbSJJLSX%2fnmpIgDqA%3d%3d"
+                ],
+                "version": "159.0.4402.43",
+                "label": "Beta\u6d4b\u8bd5\u7248",
+                "updatetime": 1796489220010
+            },
+            "dev": {
+                "size": 243536776,
+                "sha1": "b0e4bba191d0714f1f2982d007f56f04fc4629bb",
+                "sha256": "48ea6a94c72d33e031ba26d0c782bb6624de701d2e4eeca315ceea2c3df70acf",
+                "urls": [
+                    "http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/55a10276-c3f2-44b6-8538-ca82791cd155?P1=1796793632&P2=404&P3=2&P4=E0Qr%2bpjC51RRO3jaJ6REhqJNZVPVXkxe1dVa%2f9exE%2bDh9pWEjZlmhMN%2fNY2%2bsuCsAQ6mlsThe%2b9XX45ZL1p9Gw%3d%3d",
+                    "http://msedge.f.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/55a10276-c3f2-44b6-8538-ca82791cd155?P1=1796793632&P2=404&P3=2&P4=E0Qr%2bpjC51RRO3jaJ6REhqJNZVPVXkxe1dVa%2f9exE%2bDh9pWEjZlmhMN%2fNY2%2bsuCsAQ6mlsThe%2b9XX45ZL1p9Gw%3d%3d",
+                    "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/55a10276-c3f2-44b6-8538-ca82791cd155?P1=1796793632&P2=404&P3=2&P4=E0Qr%2bpjC51RRO3jaJ6REhqJNZVPVXkxe1dVa%2f9exE%2bDh9pWEjZlmhMN%2fNY2%2bsuCsAQ6mlsThe%2b9XX45ZL1p9Gw%3d%3d",
+                    "https://msedge.sf.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/55a10276-c3f2-44b6-8538-ca82791cd155?P1=1796793632&P2=404&P3=2&P4=E0Qr%2bpjC51RRO3jaJ6REhqJNZVPVXkxe1dVa%2f9exE%2bDh9pWEjZlmhMN%2fNY2%2bsuCsAQ6mlsThe%2b9XX45ZL1p9Gw%3d%3d"
+                ],
+                "version": "160.0.4435.0",
+                "label": "Dev\u5f00\u53d1\u7248",
+                "updatetime": 1796188831646
+            },
+            "canary": {
+                "size": 244511584,
+                "sha1": "1c4bc6dbf41242ca0c7994afe11f5afc87209e2a",
+                "sha256": "6d4fff3bb54dbe34bbf9a1491843fad11c4fde05101ab11f35a285fd6fe6792b",
+                "urls": [
+                    "http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/97bbcc72-837e-4104-bfdd-e5535a819873?P1=1797007053&P2=404&P3=2&P4=gbAj0eYoQf1ueHFQI6%2fV1EECB2x64uE1SuHn8iCwgTt9FQrozHkzAvN84A7CcfqgjXlr66p%2frKNhM7hr11FibA%3d%3d",
+                    "http://msedge.f.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/97bbcc72-837e-4104-bfdd-e5535a819873?P1=1797007053&P2=404&P3=2&P4=gbAj0eYoQf1ueHFQI6%2fV1EECB2x64uE1SuHn8iCwgTt9FQrozHkzAvN84A7CcfqgjXlr66p%2frKNhM7hr11FibA%3d%3d",
+                    "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/97bbcc72-837e-4104-bfdd-e5535a819873?P1=1797007053&P2=404&P3=2&P4=gbAj0eYoQf1ueHFQI6%2fV1EECB2x64uE1SuHn8iCwgTt9FQrozHkzAvN84A7CcfqgjXlr66p%2frKNhM7hr11FibA%3d%3d",
+                    "https://msedge.sf.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/97bbcc72-837e-4104-bfdd-e5535a819873?P1=1797007053&P2=404&P3=2&P4=gbAj0eYoQf1ueHFQI6%2fV1EECB2x64uE1SuHn8iCwgTt9FQrozHkzAvN84A7CcfqgjXlr66p%2frKNhM7hr11FibA%3d%3d"
+                ],
+                "version": "160.0.4442.0",
+                "label": "Canary\u91d1\u4e1d\u96c0\u7248",
+                "updatetime": 1796402252952
+            }
+        },
+        "win_x64": {
+            "stable": {
+                "size": 287136592,
+                "sha1": "47d21349dfb2d0593f13c21b2b4c68f2fd23082d",
+                "sha256": "742bdd0c132963237d81ea89e451168f18f77f51b270694bee36a159c075b89e",
+                "urls": [
+                    "http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797007053&P2=404&P3=2&P4=IF%2f%2fAuVvkEIxB6ZaCPiIh%2f1AF8OlGrnYK7o9nlF%2f9zMB4ZtuP7WpgxhwMaO7mDMY5wyIy2cJsS%2fb0wNsauX0kQ%3d%3d",
+                    "http://msedge.f.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797007053&P2=404&P3=2&P4=IF%2f%2fAuVvkEIxB6ZaCPiIh%2f1AF8OlGrnYK7o9nlF%2f9zMB4ZtuP7WpgxhwMaO7mDMY5wyIy2cJsS%2fb0wNsauX0kQ%3d%3d",
+                    "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797007053&P2=404&P3=2&P4=IF%2f%2fAuVvkEIxB6ZaCPiIh%2f1AF8OlGrnYK7o9nlF%2f9zMB4ZtuP7WpgxhwMaO7mDMY5wyIy2cJsS%2fb0wNsauX0kQ%3d%3d",
+                    "https://msedge.sf.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797007053&P2=404&P3=2&P4=IF%2f%2fAuVvkEIxB6ZaCPiIh%2f1AF8OlGrnYK7o9nlF%2f9zMB4ZtuP7WpgxhwMaO7mDMY5wyIy2cJsS%2fb0wNsauX0kQ%3d%3d"
+                ],
+                "version": "158.0.4370.61",
+                "label": "Stable\u7a33\u5b9a\u7248",
+                "updatetime": 1796402253269
+            },
+            "win7and8": {
+                "size": 140696008,
+                "sha1": "64012bc2d19c899c466b473f1984800870ec2fda",
+                "sha256": "70d496873a0a1ca14ae0a038d25856b2121b1b4b7bad9801ce639b144bac41f8",
+                "urls": [
+                    "http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/0c4084f3-1bed-4246-b8ed-206ccbe60e3c?P1=1713971721&P2=404&P3=2&P4=e1Snkq8oI%2b8BgCvWgxQ3Wj5%2f4A0cqkwg930B3OuvAGHUSY4aSs0VOmgNMRxen2u8BhpKV6mwfERdB4BqA4W0yA%3d%3d",
+                    "http://msedge.f.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/0c4084f3-1bed-4246-b8ed-206ccbe60e3c?P1=1713971722&P2=404&P3=2&P4=m9frS%2bRwqp%2blMkZsC0nC7PKFqcMsP2P7q6oarLq8ZWflO5Uwvp0wCHRKh2pS%2bxwUMsxogT6y4M7z%2bpND%2b%2b2%2feg%3d%3d",
+                    "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/0c4084f3-1bed-4246-b8ed-206ccbe60e3c?P1=1713971721&P2=404&P3=2&P4=e1Snkq8oI%2b8BgCvWgxQ3Wj5%2f4A0cqkwg930B3OuvAGHUSY4aSs0VOmgNMRxen2u8BhpKV6mwfERdB4BqA4W0yA%3d%3d",
+                    "https://msedge.sf.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/0c4084f3-1bed-4246-b8ed-206ccbe60e3c?P1=1713971722&P2=404&P3=2&P4=m9frS%2bRwqp%2blMkZsC0nC7PKFqcMsP2P7q6oarLq8ZWflO5Uwvp0wCHRKh2pS%2bxwUMsxogT6y4M7z%2bpND%2b%2b2%2feg%3d%3d"
+                ],
+                "version": "109.0.1518.140",
+                "label": "win7and8\u7a33\u5b9a\u7248",
+                "updatetime": 1713344278874
+            },
+            "beta": {
+                "size": 287764344,
+                "sha1": "38cd3a0fc22050fbd13afe31d1ffab2fef924780",
+                "sha256": "287a68b8e892af65ac237fbacfccfd01f12eaeb8fe3875fbd20f9fb0799eccdd",
+                "urls": [
+                    "http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/b8cb0142-11c7-44d3-97d9-bf1c786ee456?P1=1797094023&P2=404&P3=2&P4=Yc6yiX%2bXlkvOQBqsUG%2b5Aq2cROg49jQHlosOxIDjkRP0j7ys5xCg%2fzJGK%2bbyaVWm3ZEYoE2IczIrIjHLNYBqgw%3d%3d",
+                    "http://msedge.f.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/b8cb0142-11c7-44d3-97d9-bf1c786ee456?P1=1797094023&P2=404&P3=2&P4=Yc6yiX%2bXlkvOQBqsUG%2b5Aq2cROg49jQHlosOxIDjkRP0j7ys5xCg%2fzJGK%2bbyaVWm3ZEYoE2IczIrIjHLNYBqgw%3d%3d",
+                    "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/b8cb0142-11c7-44d3-97d9-bf1c786ee456?P1=1797094023&P2=404&P3=2&P4=Yc6yiX%2bXlkvOQBqsUG%2b5Aq2cROg49jQHlosOxIDjkRP0j7ys5xCg%2fzJGK%2bbyaVWm3ZEYoE2IczIrIjHLNYBqgw%3d%3d",
+                    "https://msedge.sf.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/b8cb0142-11c7-44d3-97d9-bf1c786ee456?P1=1797094023&P2=404&P3=2&P4=Yc6yiX%2bXlkvOQBqsUG%2b5Aq2cROg49jQHlosOxIDjkRP0j7ys5xCg%2fzJGK%2bbyaVWm3ZEYoE2IczIrIjHLNYBqgw%3d%3d"
+                ],
+                "version": "159.0.4402.43",
+                "label": "Beta\u6d4b\u8bd5\u7248",
+                "updatetime": 1796489222984
+            },
+            "dev": {
+                "size": 287035784,
+                "sha1": "cf95181c2f32318e8fcc2eb0432fa7b8b10ddce3",
+                "sha256": "056b01ff7931944c81f7240ad5fdabc8d7ed5d0f49214ea06a03142b17805ce4",
+                "urls": [
+                    "http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/d11dbd12-56d5-4b7a-8c3b-3750571f43f5?P1=1796793633&P2=404&P3=2&P4=VcmGIGhxtd86MQY1xi1IkfGG0Vh2oqxvEpU%2bvAv0hGXnYc4%2bdMAM%2fOcnd%2bS3ni89z9lxQKiIRYthTDlfqYZZBg%3d%3d",
+                    "http://msedge.f.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/d11dbd12-56d5-4b7a-8c3b-3750571f43f5?P1=1796793633&P2=404&P3=2&P4=VcmGIGhxtd86MQY1xi1IkfGG0Vh2oqxvEpU%2bvAv0hGXnYc4%2bdMAM%2fOcnd%2bS3ni89z9lxQKiIRYthTDlfqYZZBg%3d%3d",
+                    "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/d11dbd12-56d5-4b7a-8c3b-3750571f43f5?P1=1796793633&P2=404&P3=2&P4=VcmGIGhxtd86MQY1xi1IkfGG0Vh2oqxvEpU%2bvAv0hGXnYc4%2bdMAM%2fOcnd%2bS3ni89z9lxQKiIRYthTDlfqYZZBg%3d%3d",
+                    "https://msedge.sf.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/d11dbd12-56d5-4b7a-8c3b-3750571f43f5?P1=1796793633&P2=404&P3=2&P4=VcmGIGhxtd86MQY1xi1IkfGG0Vh2oqxvEpU%2bvAv0hGXnYc4%2bdMAM%2fOcnd%2bS3ni89z9lxQKiIRYthTDlfqYZZBg%3d%3d"
+                ],
+                "version": "160.0.4435.0",
+                "label": "Dev\u5f00\u53d1\u7248",
+                "updatetime": 1796188833456
+            },
+            "canary": {
+                "size": 286949256,
+                "sha1": "147847c7533db2b295232940db4c6477de23daeb",
+                "sha256": "5d2a24b3e6c73cd3f4b4d894bee164433fcd4e7e2bbe6ba70457a8be12033e6f",
+                "urls": [
+                    "http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/86b3acb4-6e84-4aef-9156-57e74cb606d5?P1=1797007054&P2=404&P3=2&P4=IYdLm2cmvIdyD7tJGqXB7ErV5ro6N5CQCWzmk29kIbzwNTsc2kA61afKfv75OWAswbLHjvMejshqftloeHmuxQ%3d%3d",
+                    "http://msedge.f.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/86b3acb4-6e84-4aef-9156-57e74cb606d5?P1=1797007054&P2=404&P3=2&P4=IYdLm2cmvIdyD7tJGqXB7ErV5ro6N5CQCWzmk29kIbzwNTsc2kA61afKfv75OWAswbLHjvMejshqftloeHmuxQ%3d%3d",
+                    "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/86b3acb4-6e84-4aef-9156-57e74cb606d5?P1=1797007054&P2=404&P3=2&P4=IYdLm2cmvIdyD7tJGqXB7ErV5ro6N5CQCWzmk29kIbzwNTsc2kA61afKfv75OWAswbLHjvMejshqftloeHmuxQ%3d%3d",
+                    "https://msedge.sf.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/86b3acb4-6e84-4aef-9156-57e74cb606d5?P1=1797007054&P2=404&P3=2&P4=IYdLm2cmvIdyD7tJGqXB7ErV5ro6N5CQCWzmk29kIbzwNTsc2kA61afKfv75OWAswbLHjvMejshqftloeHmuxQ%3d%3d"
+                ],
+                "version": "160.0.4442.0",
+                "label": "Canary\u91d1\u4e1d\u96c0\u7248",
+                "updatetime": 1796402254424
+            }
+        },
+        "win_ARM": {
+            "stable": {
+                "size": 275796304,
+                "sha1": "4dc43750a010923bf2eff0fd2322aac819137fbd",
+                "sha256": "ffb634e4e07312a75af761f5d83f310c2f10774ebfdc947715b009b146049ef6",
+                "urls": [
+                    "http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/3752c8b5-5d39-4bb3-a418-0155484a347a?P1=1797007055&P2=404&P3=2&P4=jq2OYOJ4lbgTt%2bS9P8MVy55HeF8NUJUaps0hVCXArJDaGzEwqzmG8hNzmDxpLtPHD%2bUp%2byp286umOFL06ClYiQ%3d%3d",
+                    "http://msedge.f.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/3752c8b5-5d39-4bb3-a418-0155484a347a?P1=1797007055&P2=404&P3=2&P4=jq2OYOJ4lbgTt%2bS9P8MVy55HeF8NUJUaps0hVCXArJDaGzEwqzmG8hNzmDxpLtPHD%2bUp%2byp286umOFL06ClYiQ%3d%3d",
+                    "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/3752c8b5-5d39-4bb3-a418-0155484a347a?P1=1797007055&P2=404&P3=2&P4=jq2OYOJ4lbgTt%2bS9P8MVy55HeF8NUJUaps0hVCXArJDaGzEwqzmG8hNzmDxpLtPHD%2bUp%2byp286umOFL06ClYiQ%3d%3d",
+                    "https://msedge.sf.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/3752c8b5-5d39-4bb3-a418-0155484a347a?P1=1797007055&P2=404&P3=2&P4=jq2OYOJ4lbgTt%2bS9P8MVy55HeF8NUJUaps0hVCXArJDaGzEwqzmG8hNzmDxpLtPHD%2bUp%2byp286umOFL06ClYiQ%3d%3d"
+                ],
+                "version": "158.0.4370.61",
+                "label": "Stable\u7a33\u5b9a\u7248",
+                "updatetime": 1796402254712
+            },
+            "win7and8": {
+                "size": 138498616,
+                "sha1": "ecc38339b29609c24d8091e3ef97470f2631afb1",
+                "sha256": "5de04fdc41cdbac64cecc86a3fd24ddba1520c6b7e04dbd1bfd9d3a6ec7bb971",
+                "urls": [
+                    "http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/630083c1-24b5-4545-9b0b-0f35a727bf89?P1=1713971736&P2=404&P3=2&P4=VwZvL8CnSoFzIxRHie%2bpQIisL2pGq809GH%2b5Kmovxck8ofrPNxhvFwa7YJJaby2a14BxYQTvEtC7BbmF9aMM3g%3d%3d",
+                    "http://msedge.f.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/630083c1-24b5-4545-9b0b-0f35a727bf89?P1=1713971737&P2=404&P3=2&P4=HwSJNcfWf2ET4FDUILxgyP4IpDuLWD3YiVw6oC4DEnU0w1hC5wjjh1hcBWZfEGtwkpJlFnpzwlQmOcBUkxMARQ%3d%3d",
+                    "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/630083c1-24b5-4545-9b0b-0f35a727bf89?P1=1713971736&P2=404&P3=2&P4=VwZvL8CnSoFzIxRHie%2bpQIisL2pGq809GH%2b5Kmovxck8ofrPNxhvFwa7YJJaby2a14BxYQTvEtC7BbmF9aMM3g%3d%3d",
+                    "https://msedge.sf.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/630083c1-24b5-4545-9b0b-0f35a727bf89?P1=1713971737&P2=404&P3=2&P4=HwSJNcfWf2ET4FDUILxgyP4IpDuLWD3YiVw6oC4DEnU0w1hC5wjjh1hcBWZfEGtwkpJlFnpzwlQmOcBUkxMARQ%3d%3d"
+                ],
+                "version": "109.0.1518.140",
+                "label": "win7and8\u7a33\u5b9a\u7248",
+                "updatetime": 1713344278874
+            },
+            "beta": {
+                "size": 276796752,
+                "sha1": "e2893687a5424ca843cfa269817e870da897d152",
+                "sha256": "3811dfc405d444f7e81dcaba6cc1934991f0eee95946c734c805596eab45b0db",
+                "urls": [
+                    "http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e41ef9e4-4037-46b4-bcdd-b25447fb03ae?P1=1797094026&P2=404&P3=2&P4=do3L%2fJVrmSBaw6nmjAwQvtp2rCO0sisOo%2f17MYd1YYrLC8lFeHl%2fxWqzb1K1zXXCTLProcjvpz0qC8bEJyct8w%3d%3d",
+                    "http://msedge.f.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e41ef9e4-4037-46b4-bcdd-b25447fb03ae?P1=1797094026&P2=404&P3=2&P4=do3L%2fJVrmSBaw6nmjAwQvtp2rCO0sisOo%2f17MYd1YYrLC8lFeHl%2fxWqzb1K1zXXCTLProcjvpz0qC8bEJyct8w%3d%3d",
+                    "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e41ef9e4-4037-46b4-bcdd-b25447fb03ae?P1=1797094026&P2=404&P3=2&P4=do3L%2fJVrmSBaw6nmjAwQvtp2rCO0sisOo%2f17MYd1YYrLC8lFeHl%2fxWqzb1K1zXXCTLProcjvpz0qC8bEJyct8w%3d%3d",
+                    "https://msedge.sf.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e41ef9e4-4037-46b4-bcdd-b25447fb03ae?P1=1797094026&P2=404&P3=2&P4=do3L%2fJVrmSBaw6nmjAwQvtp2rCO0sisOo%2f17MYd1YYrLC8lFeHl%2fxWqzb1K1zXXCTLProcjvpz0qC8bEJyct8w%3d%3d"
+                ],
+                "version": "159.0.4402.43",
+                "label": "Beta\u6d4b\u8bd5\u7248",
+                "updatetime": 1796489225883
+            },
+            "dev": {
+                "size": 276042120,
+                "sha1": "e69040ac4c2169a8557c39f177d848521c5480de",
+                "sha256": "542cb207a51cc9761b80e6362fd30c1c2a731029aac80f028fb71a06b2c2cfae",
+                "urls": [
+                    "http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/d796beff-6dd2-40cf-9d76-1f063970e54c?P1=1796793635&P2=404&P3=2&P4=mCMtwC6kSEaxEg3Ch4KJwstzbHbKRUe5nVttv3s3ACq%2fklTlhErpGRZOPo3dfXrtNdvAjueT41JEBEDOIbDU%2bg%3d%3d",
+                    "http://msedge.f.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/d796beff-6dd2-40cf-9d76-1f063970e54c?P1=1796793636&P2=404&P3=2&P4=bJFyiQcAUy%2fHzpxe6jXr0RqQEK8insxtR1I4mom4PCd28zuJMInc1i36nqDb4ZJs4dWInl94jNc2oiJlIgjggg%3d%3d",
+                    "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/d796beff-6dd2-40cf-9d76-1f063970e54c?P1=1796793635&P2=404&P3=2&P4=mCMtwC6kSEaxEg3Ch4KJwstzbHbKRUe5nVttv3s3ACq%2fklTlhErpGRZOPo3dfXrtNdvAjueT41JEBEDOIbDU%2bg%3d%3d",
+                    "https://msedge.sf.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/d796beff-6dd2-40cf-9d76-1f063970e54c?P1=1796793636&P2=404&P3=2&P4=bJFyiQcAUy%2fHzpxe6jXr0RqQEK8insxtR1I4mom4PCd28zuJMInc1i36nqDb4ZJs4dWInl94jNc2oiJlIgjggg%3d%3d"
+                ],
+                "version": "160.0.4435.0",
+                "label": "Dev\u5f00\u53d1\u7248",
+                "updatetime": 1796188835525
+            },
+            "canary": {
+                "size": 275934560,
+                "sha1": "90a732d51acb5aae8a4a702fd72bf6bb6f21be3c",
+                "sha256": "f2eecff2065e06776b5262d09a6e3df440292a424daee9244446512ecc26c47c",
+                "urls": [
+                    "http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/aa64c41c-ef7f-4f24-9809-e0d4dbe46730?P1=1797007056&P2=404&P3=2&P4=UJlZWHjQ2%2fodZZGQTDsg%2bdTxD9WT9scUApK4oRurmskqg0NiAoa9yGJwV0e1z%2f25VlGfzLFUGAHOlI424ANWJg%3d%3d",
+                    "http://msedge.f.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/aa64c41c-ef7f-4f24-9809-e0d4dbe46730?P1=1797007056&P2=404&P3=2&P4=UJlZWHjQ2%2fodZZGQTDsg%2bdTxD9WT9scUApK4oRurmskqg0NiAoa9yGJwV0e1z%2f25VlGfzLFUGAHOlI424ANWJg%3d%3d",
+                    "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/aa64c41c-ef7f-4f24-9809-e0d4dbe46730?P1=1797007056&P2=404&P3=2&P4=UJlZWHjQ2%2fodZZGQTDsg%2bdTxD9WT9scUApK4oRurmskqg0NiAoa9yGJwV0e1z%2f25VlGfzLFUGAHOlI424ANWJg%3d%3d",
+                    "https://msedge.sf.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/aa64c41c-ef7f-4f24-9809-e0d4dbe46730?P1=1797007056&P2=404&P3=2&P4=UJlZWHjQ2%2fodZZGQTDsg%2bdTxD9WT9scUApK4oRurmskqg0NiAoa9yGJwV0e1z%2f25VlGfzLFUGAHOlI424ANWJg%3d%3d"
+                ],
+                "version": "160.0.4442.0",
+                "label": "Canary\u91d1\u4e1d\u96c0\u7248",
+                "updatetime": 1796402256434
+            }
+        }
+    }
+}
