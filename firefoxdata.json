@@ -1,0 +1,99 @@
+{
+    "time": 1797688156678,
+    "data": {
+        "win_x86": {
+            "release": {
+                "version": "162.0.1",
+                "size": "85983184",
+                "crc32c": "5c88cc0f",
+                "md5": "59ec0cb4b2921e73c6d2e1d3421068e3",
+                "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/win32/zh-CN/Firefox%20Setup%20162.0.1.exe",
+                "label": "Release\u53d1\u884c\u7248",
+                "updatetime": 1797295709000
+            },
+            "esr": {
+                "version": "153.9.0",
+                "size": "79649928",
+                "crc32c": "b25d42fe",
+                "md5": "8192ebeeb3387537822893ca1ca33524",
+                "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/153.9.0esr/win32/zh-CN/Firefox%20Setup%20153.9.0esr.exe",
+                "label": "Esr\u7a33\u5b9a\u7248",
+                "updatetime": 1796701531000
+            },
+            "beta": {
+                "version": "163.0b6",
+                "size": "85924536",
+                "crc32c": "f0886702",
+                "md5": "bfebbd29a52e49caccd782cf09389efb",
+                "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/163.0b6/win32/zh-CN/Firefox%20Setup%20163.0b6.exe",
+                "label": "Beta\u6d4b\u8bd5\u7248",
+                "updatetime": 1797606189000
+            },
+            "dev": {
+                "version": "163.0b6",
+                "size": "86348056",
+                "crc32c": "9652a36d",
+                "md5": "d9adcd257dace295fd183f77a2b42fa0",
+                "url": "https://download-installer.cdn.mozilla.net/pub/devedition/releases/163.0b6/win32/zh-CN/Firefox%20Setup%20163.0b6.exe",
+                "label": "Dev \u5f00\u53d1\u7248",
+                "updatetime": 1797604340000
+            },
+            "nightly": {
+                "version": "164.0a1",
+                "size": "86864864",
+                "crc32c": "8b173312",
+                "md5": "c303583c7b725439413532388e2a8430",
+                "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/latest-mozilla-central-l10n/firefox-164.0a1.zh-CN.win32.installer.exe",
+                "label": "Nightly\u6bcf\u591c\u7248",
+                "updatetime": 1797676723000
+            }
+        },
+        "win_x64": {
+            "release": {
+                "version": "162.0.1",
+                "size": "97509856",
+                "crc32c": "ecf10eb8",
+                "md5": "fb4fc1b3fe3194f52289c0c8c5817853",
+                "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/win64/zh-CN/Firefox%20Setup%20162.0.1.exe",
+                "label": "Release\u53d1\u884c\u7248",
+                "updatetime": 1797295803000
+            },
+            "esr": {
+                "version": "153.9.0",
+                "size": "90190512",
+                "crc32c": "3d0ce86c",
+                "md5": "361bd91139f70b30117951e1bf1850a6",
+                "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/153.9.0esr/win64/zh-CN/Firefox%20Setup%20153.9.0esr.exe",
+                "label": "Esr\u7a33\u5b9a\u7248",
+                "updatetime": 1796701592000
+            },
+            "beta": {
+                "version": "163.0b6",
+                "size": "97472432",
+                "crc32c": "d2e7a60a",
+                "md5": "ca048f0c550a2981dc38b29bb27adfe3",
+                "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/163.0b6/win64/zh-CN/Firefox%20Setup%20163.0b6.exe",
+                "label": "Beta\u6d4b\u8bd5\u7248",
+                "updatetime": 1797606284000
+            },
+            "dev": {
+                "version": "163.0b6",
+                "size": "98294280",
+                "crc32c": "c3952044",
+                "md5": "be1447ea223615937a27466073dac2a5",
+                "url": "https://download-installer.cdn.mozilla.net/pub/devedition/releases/163.0b6/win64/zh-CN/Firefox%20Setup%20163.0b6.exe",
+                "label": "Dev \u5f00\u53d1\u7248",
+                "updatetime": 1797604409000
+            },
+            "nightly": {
+                "version": "164.0a1",
+                "size": "99187984",
+                "crc32c": "8ad54349",
+                "md5": "710fe7c4184ad94cd705ddaf47b9f81b",
+                "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/latest-mozilla-central-l10n/firefox-164.0a1.zh-CN.win64.installer.exe",
+                "label": "Nightly\u6bcf\u591c\u7248",
+                "updatetime": 1797676299000
+            }
+        }
+    }
+}
