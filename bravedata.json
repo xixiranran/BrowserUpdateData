@@ -1,0 +1,119 @@
+{
+    "time": 1798902075220,
+    "data": {
+        "win_x86": {
+            "release": {
+                "version": "159.1.101.68",
+                "size": 154573904,
+                "sha1": "00a57706a360d3496b04027694cbbb26de0ad73f",
+                "sha256": "b36d45d6ff7c318842ccf97718fb73e42d5891d8c3d9ec7bd3105f754be137cd",
+                "url": "https://updates-cdn.bravesoftware.com/build/Brave-Release/x86-rel/win/159.1.101.68/brave_installer-ia32.exe",
+                "label": "Release\u53d1\u884c\u7248",
+                "updatetime": 1798039714179
+            },
+            "beta": {
+                "version": "160.1.103.58",
+                "size": 159579216,
+                "sha1": "9b25f7b28e21906430df6263229e424614575db7",
+                "sha256": "b3edc53c3c2d5bbdee7711088d37426afd9c1ecc8bbb2e054dd6ae29c5ea9023",
+                "url": "https://updates-cdn.bravesoftware.com/build/Brave-Browser-Beta/x86-be/win/160.1.103.58/brave_installer-ia32.exe",
+                "label": "Beta\u6d4b\u8bd5\u7248",
+                "updatetime": 1798560687082
+            },
+            "dev": {
+                "version": "119.1.61.87",
+                "size": 111640088,
+                "sha1": "c2d966599d2cbfa5ea48657ec0a9dac272a8687f",
+                "sha256": "1af9224406ff10ab9bfbc5711cfecff15cdd44078a369d598c7c942de446a56d",
+                "url": "https://updates-cdn.bravesoftware.com/build/Brave-Browser/x86-dev/win/119.1.61.87/brave_installer-ia32.exe",
+                "label": "Dev\u5f00\u53d1\u7248",
+                "updatetime": 1714444980421
+            },
+            "nightly": {
+                "version": "160.1.104.46",
+                "size": 159696464,
+                "sha1": "c2520a1ce10a920841ac8c96e80b44bd75661b8b",
+                "sha256": "d9b646e972c4eefaf5782058dfa217d2d2b464c1a66d278377d5162fddb5ba8b",
+                "url": "https://updates-cdn.bravesoftware.com/build/Brave-Browser-Nightly/x86-ni/win/160.1.104.46/brave_installer-ia32.exe",
+                "label": "Nightly\u6bcf\u591c\u7248",
+                "updatetime": 1798820376498
+            }
+        },
+        "win_x64": {
+            "release": {
+                "version": "159.1.101.68",
+                "size": 172106832,
+                "sha1": "bad1ef7c28188a9b00e02230f6729cd699e7c197",
+                "sha256": "0cac6a1ff7588e7179920125ebe7fcba619710f315abdf38687e63d4667bff33",
+                "url": "https://updates-cdn.bravesoftware.com/build/Brave-Release/x64-rel/win/159.1.101.68/brave_installer-x64.exe",
+                "label": "Release\u53d1\u884c\u7248",
+                "updatetime": 1798039714869
+            },
+            "beta": {
+                "version": "160.1.103.58",
+                "size": 176863312,
+                "sha1": "90a3f16fce217e5cfad48acc4d849e585f7b9140",
+                "sha256": "e151ff9c108cf978a00d34adc0330c940fe4268eac5147bf544a3b0e5d8d017f",
+                "url": "https://updates-cdn.bravesoftware.com/build/Brave-Browser-Beta/x64-be/win/160.1.103.58/brave_installer-x64.exe",
+                "label": "Beta\u6d4b\u8bd5\u7248",
+                "updatetime": 1798560687460
+            },
+            "dev": {
+                "version": "119.1.61.87",
+                "size": 123560472,
+                "sha1": "df0db94a2726c7e195e3865ba6b66b01f33cdbcd",
+                "sha256": "eb42858b83fc416e8a41ff151a58d5f48bb6cfd88564fa4930ebcf2e149ed878",
+                "url": "https://updates-cdn.bravesoftware.com/build/Brave-Browser/x64-dev/win/119.1.61.87/brave_installer-x64.exe",
+                "label": "Dev\u5f00\u53d1\u7248",
+                "updatetime": 1714444982753
+            },
+            "nightly": {
+                "version": "160.1.104.46",
+                "size": 177065040,
+                "sha1": "c4dfde19af676ee77a5c0e0d059915de57c97063",
+                "sha256": "66e38aebbda1fc9898f7789d53f641d9bf3dfee11b3053bb885dfa492fc93cfa",
+                "url": "https://updates-cdn.bravesoftware.com/build/Brave-Browser-Nightly/x64-ni/win/160.1.104.46/brave_installer-x64.exe",
+                "label": "Nightly\u6bcf\u591c\u7248",
+                "updatetime": 1798820377144
+            }
+        },
+        "win_arm64": {
+            "release": {
+                "version": "159.1.101.68",
+                "size": 173912656,
+                "sha1": "5423a61b6e85fe90fd389d5919530648b8f9c980",
+                "sha256": "1aef11c22dd39d3b399eb828b0dc7c203e7a9f9e72e86871b3293259ebd12cfe",
+                "url": "https://updates-cdn.bravesoftware.com/build/Brave-Release/arm64-rel/win/159.1.101.68/brave_installer-arm64.exe",
+                "label": "Release\u53d1\u884c\u7248",
+                "updatetime": 1798039715839
+            },
+            "beta": {
+                "version": "160.1.103.58",
+                "size": 175640144,
+                "sha1": "59d7519ae8adbcb44de2d8e90456e19d90a05b5e",
+                "sha256": "d3d03312c250a913a8db6de36f8b915aa16af8f0f04b248ca5f7db9d089f9811",
+                "url": "https://updates-cdn.bravesoftware.com/build/Brave-Browser-Beta/arm64-be/win/160.1.103.58/brave_installer-arm64.exe",
+                "label": "Beta\u6d4b\u8bd5\u7248",
+                "updatetime": 1798560687913
+            },
+            "dev": {
+                "version": "119.1.61.87",
+                "size": 119863832,
+                "sha1": "e2c8245927a3a5500800682ce4cf146627b6ac56",
+                "sha256": "6a75260acb8e2956be7d9f47d651cb6cf335ea86215936ea588ee91839c55702",
+                "url": "https://updates-cdn.bravesoftware.com/build/Brave-Browser/arm64-dev/win/119.1.61.87/brave_installer-arm64.exe",
+                "label": "Dev\u5f00\u53d1\u7248",
+                "updatetime": 1714444985343
+            },
+            "nightly": {
+                "version": "160.1.104.46",
+                "size": 175794768,
+                "sha1": "05840d3ee8883860fdb3527c37dd86c6b525b9ad",
+                "sha256": "3b76889b48df4afa8bbd1f6805c82fc93c0a44578f8e9e74f477d4bdb7e92b0a",
+                "url": "https://updates-cdn.bravesoftware.com/build/Brave-Browser-Nightly/arm64-ni/win/160.1.104.46/brave_installer-arm64.exe",
+                "label": "Nightly\u6bcf\u591c\u7248",
+                "updatetime": 1798820377582
+            }
+        }
+    }
+}
